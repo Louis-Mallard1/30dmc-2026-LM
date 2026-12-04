@@ -1,7 +1,7 @@
 {
   "annee": 2026,
   "titre": "Trente cartes de Rochefort",
-  "nb_livrees": 24,
+  "nb_livrees": 25,
   "nb_jours": 30,
   "cartes": [
     {
@@ -1363,7 +1363,55 @@
       "theme": "Is this a map?",
       "consigne": "Entre carte et art",
       "slug": "25-is-this-a-map",
-      "etat": "a_venir"
+      "etat": "livree",
+      "titre": "Rochefort",
+      "sources": [
+        "© IGN – BD TOPO®, ADMIN EXPRESS COG – Licence Ouverte Etalab 2.0",
+        "Géoplateforme, données extraites le 08/11/2026"
+      ],
+      "date": "2026-12-04",
+      "page": "carte/25-is-this-a-map/",
+      "images": {
+        "480": {
+          "chemin": "img/25-is-this-a-map_480.webp",
+          "largeur": 480,
+          "hauteur": 600
+        },
+        "960": {
+          "chemin": "img/25-is-this-a-map_960.webp",
+          "largeur": 960,
+          "hauteur": 1200
+        },
+        "1350": {
+          "chemin": "img/25-is-this-a-map_1350.webp",
+          "largeur": 1080,
+          "hauteur": 1350
+        },
+        "hd": {
+          "chemin": "img/25-is-this-a-map_hd.webp",
+          "largeur": 4320,
+          "hauteur": 5400
+        },
+        "partage": {
+          "chemin": "img/25-is-this-a-map_partage.jpg",
+          "largeur": 1200,
+          "hauteur": 630
+        }
+      },
+      "telechargements": {
+        "hd": {
+          "chemin": "telechargements/25-is-this-a-map_HD.png",
+          "octets": 10106140,
+          "format": "PNG",
+          "nom": "30DMC2026_25_Is-this-a-map_Louis-MALLARD.png"
+        },
+        "pdf": {
+          "chemin": "telechargements/25-is-this-a-map.pdf",
+          "octets": 1460037,
+          "format": "PDF",
+          "nom": "30DMC2026_25_Is-this-a-map_Louis-MALLARD.pdf"
+        }
+      }
     },
     {
       "jour": "26",
