@@ -1,7 +1,7 @@
 {
   "annee": 2026,
   "titre": "Trente cartes de Rochefort",
-  "nb_livrees": 26,
+  "nb_livrees": 28,
   "nb_jours": 30,
   "cartes": [
     {
@@ -1475,14 +1475,115 @@
       "theme": "New tool",
       "consigne": "Un nouvel outil dans sa chaîne de production",
       "slug": "27-new-tool",
-      "etat": "a_venir"
+      "etat": "livree",
+      "titre": "La Corderie Royale, point par point",
+      "sources": [
+        "© IGN – LiDAR HD (nuage de points classé) – Licence Ouverte Etalab 2.0",
+        "© IGN – BD TOPO® – Licence Ouverte Etalab 2.0",
+        "Géoplateforme, données extraites le 05/12/2026",
+        "Textes : ACCR – Corderie Royale (accr-europe.org) ; Wikipédia – Arsenal de Rochefort (CC BY-SA)"
+      ],
+      "date": "2026-12-05",
+      "page": "carte/27-new-tool/",
+      "images": {
+        "480": {
+          "chemin": "img/27-new-tool_480.webp",
+          "largeur": 480,
+          "hauteur": 600
+        },
+        "960": {
+          "chemin": "img/27-new-tool_960.webp",
+          "largeur": 960,
+          "hauteur": 1200
+        },
+        "1350": {
+          "chemin": "img/27-new-tool_1350.webp",
+          "largeur": 1080,
+          "hauteur": 1350
+        },
+        "hd": {
+          "chemin": "img/27-new-tool_hd.webp",
+          "largeur": 4320,
+          "hauteur": 5400
+        },
+        "partage": {
+          "chemin": "img/27-new-tool_partage.jpg",
+          "largeur": 1200,
+          "hauteur": 630
+        }
+      },
+      "telechargements": {
+        "hd": {
+          "chemin": "telechargements/27-new-tool_HD.png",
+          "octets": 14574994,
+          "format": "PNG",
+          "nom": "30DMC2026_27_New-tool_Louis-MALLARD.png"
+        },
+        "pdf": {
+          "chemin": "telechargements/27-new-tool.pdf",
+          "octets": 2563557,
+          "format": "PDF",
+          "nom": "30DMC2026_27_New-tool_Louis-MALLARD.pdf"
+        }
+      }
     },
     {
       "jour": "28",
       "theme": "Senses: Feeling",
       "consigne": "Un sentiment abstrait",
       "slug": "28-feeling",
-      "etat": "a_venir"
+      "etat": "livree",
+      "titre": "Rochefort, à toucher du regard",
+      "sources": [
+        "© IGN – LiDAR HD MNS, MNT – Licence Ouverte Etalab 2.0",
+        "© IGN – BD TOPO® – Licence Ouverte Etalab 2.0",
+        "© contributeurs OpenStreetMap (ODbL)",
+        "Géoplateforme, données extraites le 05/12/2026",
+        "Braille : Code braille français uniformisé (2008) ; L. Braille : Encyclopædia Britannica"
+      ],
+      "date": "2026-12-05",
+      "page": "carte/28-feeling/",
+      "images": {
+        "480": {
+          "chemin": "img/28-feeling_480.webp",
+          "largeur": 480,
+          "hauteur": 600
+        },
+        "960": {
+          "chemin": "img/28-feeling_960.webp",
+          "largeur": 960,
+          "hauteur": 1200
+        },
+        "1350": {
+          "chemin": "img/28-feeling_1350.webp",
+          "largeur": 1080,
+          "hauteur": 1350
+        },
+        "hd": {
+          "chemin": "img/28-feeling_hd.webp",
+          "largeur": 4320,
+          "hauteur": 5400
+        },
+        "partage": {
+          "chemin": "img/28-feeling_partage.jpg",
+          "largeur": 1200,
+          "hauteur": 630
+        }
+      },
+      "telechargements": {
+        "hd": {
+          "chemin": "telechargements/28-feeling_HD.png",
+          "octets": 11493920,
+          "format": "PNG",
+          "nom": "30DMC2026_28_Senses-Feeling_Louis-MALLARD.png"
+        },
+        "pdf": {
+          "chemin": "telechargements/28-feeling.pdf",
+          "octets": 1839021,
+          "format": "PDF",
+          "nom": "30DMC2026_28_Senses-Feeling_Louis-MALLARD.pdf"
+        }
+      }
     },
     {
       "jour": "29",
