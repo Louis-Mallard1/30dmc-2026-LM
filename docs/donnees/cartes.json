@@ -1,7 +1,7 @@
 {
   "annee": 2026,
   "titre": "Trente cartes de Rochefort",
-  "nb_livrees": 28,
+  "nb_livrees": 29,
   "nb_jours": 30,
   "cartes": [
     {
@@ -1590,7 +1590,56 @@
       "theme": "Raster",
       "consigne": "Quelque chose d'intéressant avec des pixels",
       "slug": "29-raster",
-      "etat": "a_venir"
+      "etat": "livree",
+      "titre": "L'album de famille de Rochefort",
+      "sources": [
+        "© IGN – BD ORTHO® (Licence Ouverte Etalab 2.0)",
+        "© IGN – Photographies aériennes historiques 1950-1965 (vols de mai-juin 1957), Remonter le temps (Licence Ouverte Etalab 2.0)",
+        "Géoplateforme IGN, consulté le 05/12/2026"
+      ],
+      "date": "2026-12-05",
+      "page": "carte/29-raster/",
+      "images": {
+        "480": {
+          "chemin": "img/29-raster_480.webp",
+          "largeur": 480,
+          "hauteur": 600
+        },
+        "960": {
+          "chemin": "img/29-raster_960.webp",
+          "largeur": 960,
+          "hauteur": 1200
+        },
+        "1350": {
+          "chemin": "img/29-raster_1350.webp",
+          "largeur": 1080,
+          "hauteur": 1350
+        },
+        "hd": {
+          "chemin": "img/29-raster_hd.webp",
+          "largeur": 4320,
+          "hauteur": 5400
+        },
+        "partage": {
+          "chemin": "img/29-raster_partage.jpg",
+          "largeur": 1200,
+          "hauteur": 630
+        }
+      },
+      "telechargements": {
+        "hd": {
+          "chemin": "telechargements/29-raster_HD.png",
+          "octets": 17226088,
+          "format": "PNG",
+          "nom": "30DMC2026_29_Raster_Louis-MALLARD.png"
+        },
+        "pdf": {
+          "chemin": "telechargements/29-raster.pdf",
+          "octets": 3956808,
+          "format": "PDF",
+          "nom": "30DMC2026_29_Raster_Louis-MALLARD.pdf"
+        }
+      }
     },
     {
       "jour": "30",
